@@ -1,10 +1,9 @@
 mod day_01;
+mod day_02;
 
-use crate::day_01::part_01::{Part, solution};
+use crate::day_02::part_01::solution;
 
 fn main() {
-    let mut sol = solution(Part::One);
-    println!("{sol:?}");
-    sol = solution(Part::Two);
+    let sol = solution();
     println!("{sol:?}");
 }
