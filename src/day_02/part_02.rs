@@ -35,10 +35,10 @@ fn maximize(input: &mut HashMap<char, i32>) -> i32 {
 
             start = index;
         } else {
-            if index == 0 {
+            index -= 1;
+
+            if index < 0 {
                 index = 5;
-            } else {
-                index -= 1;
             }
         }
     }
