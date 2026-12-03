@@ -5,7 +5,7 @@ fn maximize(input: &mut HashMap<char, i32>) -> i32 {
     let mut start = 0;
     let mut index = 0;
 
-    'a: while !input.is_empty() {
+    while !input.is_empty() {
         let next: char = match index {
             0 => 'r',
             1 => 'o',
