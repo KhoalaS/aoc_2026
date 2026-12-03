@@ -1,4 +1,4 @@
-use std::{collections::HashMap, fs, hash::Hash, path::absolute};
+use std::{collections::HashMap, fs};
 
 fn maximize(input: &mut HashMap<char, i32>) -> i32 {
     let mut steps = 0;
@@ -23,7 +23,7 @@ fn maximize(input: &mut HashMap<char, i32>) -> i32 {
                 6 - (start - index).abs()
             };
 
-            steps += distance.abs();
+            steps += distance;
 
             if let Some(v) = input.get(&next) {
                 if *v == 1 {
